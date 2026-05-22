@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>NotificationApp</RootNamespace>
+    <AssemblyName>NotificationApp</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ApplicationDefinition Include="NotificationApp\App.xaml" />
+    <Page Include="NotificationApp\MainWindow.xaml" />
+    <Compile Include="NotificationApp\App.xaml.cs" />
+    <Compile Include="NotificationApp\MainWindow.xaml.cs" />
+    <Compile Include="NotificationApp\NativeMethods.cs" />
+  </ItemGroup>
+
+</Project>
